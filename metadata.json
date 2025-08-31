@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Sangam",
+  "description": "A unified social media application combining features from Instagram, Discord, WhatsApp, and LinkedIn. It provides a rich feed, private messaging, professional profiles, and community groups in a sleek, modern interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

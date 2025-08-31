@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NexusSphere</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root, [data-theme="default"] {
+        --color-primary: #0a0a0a;
+        --color-secondary: #1a1a1a;
+        --color-accent: #2a64f5;
+        --color-accent-hover: #1f4db3;
+        --color-accent-text: #ffffff;
+        --color-text-primary: #f0f2f5;
+        --color-text-secondary: #a8b3cf;
+        --color-border-color: #282828;
+      }
+      [data-theme="dark-gold"] {
+        --color-primary: #121212;
+        --color-secondary: #1E1E1E;
+        --color-accent: #D4AF37;
+        --color-accent-hover: #B89B2E;
+        --color-accent-text: #121212;
+        --color-text-primary: #E0E0E0;
+        --color-text-secondary: #A0A0A0;
+        --color-border-color: #333333;
+      }
+      [data-theme="dark-purple"] {
+        --color-primary: #100f1c;
+        --color-secondary: #1c1b2e;
+        --color-accent: #8A2BE2;
+        --color-accent-hover: #7B24CB;
+        --color-accent-text: #ffffff;
+        --color-text-primary: #E8E6FC;
+        --color-text-secondary: #A6A4C1;
+        --color-border-color: #2a2845;
+      }
+      [data-theme="dark-light"] {
+        --color-primary: #181818;
+        --color-secondary: #222222;
+        --color-accent: #EAEAEA;
+        --color-accent-hover: #D0D0D0;
+        --color-accent-text: #181818;
+        --color-text-primary: #F5F5F5;
+        --color-text-secondary: #B0B0B0;
+        --color-border-color: #383838;
+      }
+      [data-theme="dark-royal"] {
+        --color-primary: #0b1120;
+        --color-secondary: #131c31;
+        --color-accent: #4169E1;
+        --color-accent-hover: #3658BC;
+        --color-accent-text: #ffffff;
+        --color-text-primary: #DDE4F3;
+        --color-text-secondary: #8B99B9;
+        --color-border-color: #202b46;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary': 'var(--color-primary)',
+              'secondary': 'var(--color-secondary)',
+              'accent': 'var(--color-accent)',
+              'accent-hover': 'var(--color-accent-hover)',
+              'accent-text': 'var(--color-accent-text)',
+              'text-primary': 'var(--color-text-primary)',
+              'text-secondary': 'var(--color-text-secondary)',
+              'border-color': 'var(--color-border-color)',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.16.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-primary text-text-primary">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
